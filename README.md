@@ -2,11 +2,18 @@
   <img src="header.png" width="100%" alt="Allan Correa - Header">
 </p>
 
+<h1 align="center">Olá, eu sou o Allan Correa 👋</h1>
+
 <p align="center">
-  <img src="https://www.imagensanimadas.com/data/media/562/linha-imagem-animada-0015.gif" width="100%">
+  Estudante de Engenharia de Software · Técnico em Análise e Desenvolvimento de Sistemas (SENAI)<br>
+  Desenvolvimento web, automação e jogos · Brasil 🇧🇷
 </p>
 
-<h1 align="center">Seja bem-vindo(a) ao meu perfil! 👋</h1>
+<p align="center">
+  <a href="https://www.linkedin.com/in/allancorr3a/"><img src="https://img.shields.io/badge/LinkedIn-allancorr3a-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:AllanCorr3a@gmail.com"><img src="https://img.shields.io/badge/E--mail-AllanCorr3a@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="https://itsthetsu.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-itsthetsu.github.io-181717?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"></a>
+</p>
 
 <p align="center">
   <em>“A mente que se abre a uma nova ideia jamais voltará ao seu tamanho original.” – Albert Einstein</em>
@@ -16,74 +23,75 @@
 
 ## 👨‍💻 Sobre mim
 
-Meu nome é **Allan Correa**, sou estudante de **Engenharia de Software** com formação técnica em **Análise e Desenvolvimento de Sistemas** pelo SENAI. Tenho experiência como **assistente de e-commerce**, além de prática em desenvolvimento web, design, cibersegurança e bancos de dados.
+Sou apaixonado por resolver problemas e transformar ideias em soluções funcionais e criativas. Tenho base em **desenvolvimento web**, **bancos de dados**, **design** e **cibersegurança**, além de experiência prévia como **assistente de e-commerce**, o que me deu uma boa visão de como o produto funciona do lado de quem usa.
 
-Sou apaixonado por resolver problemas, aprender coisas novas e transformar ideias em soluções funcionais e criativas. Busco oportunidades para evoluir como desenvolvedor e criar projetos inovadores, incluindo no mundo dos games e da automação.
+Hoje busco evoluir como desenvolvedor e participar de projetos que me desafiem, incluindo **games** e **automação**.
 
----
-
-## 🚀 Tecnologias que já utilizei
-
-<p align="center">
-  <!-- Linguagens de programação -->
-  <code><img height="40" title="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"></code>
-  <code><img height="40" title="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"></code>
-  <code><img height="40" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"></code>
-  <code><img height="40" title="PHP" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"></code>
-  <code><img height="40" title="Java" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"></code>
-  <code><img height="40" title="Lua" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Lua-Logo.svg"></code>
-  <code><img height="40" title="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"></code>
-  <code><img height="40" title="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"></code>
-  <code><img height="40" title="SQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"></code>
-  <code><img height="40" title="Shell Script" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg"></code>
-  <code><img height="40" title="VBA (Excel)" src="https://img.icons8.com/color/48/000000/ms-excel.png"></code>
-</p>
-
-<p align="center">
-  <!-- Frameworks e Ferramentas -->
-  <code><img height="40" title="Node.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"></code>
-  <code><img height="40" title="Vue.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg"></code>
-  <code><img height="40" title="Bootstrap" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"></code>
-  <code><img height="40" title="SASS" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg"></code>
-  <code><img height="40" title="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"></code>
-  <code><img height="40" title="GitHub" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"></code>
-</p>
-
-<p align="center">
-  <!-- Design e UI/UX -->
-  <code><img height="40" title="Figma" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"></code>
-  <code><img height="40" title="Photoshop" src="https://cdn-icons-png.flaticon.com/512/5968/5968520.png"></code>
-  <code><img height="40" title="Illustrator" src="https://cdn-icons-png.flaticon.com/128/5968/5968472.png"></code>
-</p>
+- 🔭 Foco atual: back-end com Node.js, TypeScript e testes automatizados
+- 🎮 Explorando: desenvolvimento de jogos com Roblox Lua
+- 🌱 Sempre aprendendo, de preferência construindo algo
 
 ---
 
-## 📊 GitHub Insights
+## 🛠️ Tecnologias
+
+**Linguagens**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,py,php,java,lua,html,css,mysql,bash" alt="Linguagens">
+</p>
+
+**Frameworks e ferramentas**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,vue,bootstrap,sass,git,github" alt="Frameworks e ferramentas">
+</p>
+
+**Design e UI/UX**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai" alt="Design">
+</p>
+
+> Também uso **VBA (Excel)** para automatizar planilhas e rotinas de escritório.
+
+---
+
+## 📌 Projetos em destaque
+
+| Projeto | Stack | Sobre |
+| --- | --- | --- |
+| [**MangaHaven**](https://github.com/allancorr3a/MangaHaven) | JavaScript | Projeto web em JavaScript |
+| [**Portfólio**](https://github.com/allancorr3a/itsthetsu.github.io) | HTML · CSS | Meu portfólio online: [itsthetsu.github.io](https://itsthetsu.github.io) |
+| [**MyList**](https://github.com/allancorr3a/MyList) | Java | Aplicação em Java |
+| [**Classificador de Nível de Herói**](https://github.com/allancorr3a/ClassificadorDeNivelDeHeroiDIO) | JavaScript | Desafio de lógica de programação do curso da DIO |
+| [**Calculadora de Ranqueadas**](https://github.com/allancorr3a/CalculadoraDeRanqueadas) | JavaScript | Desafio de lógica de programação do curso da DIO |
+
+---
+
+## 📊 GitHub em números
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItstheTsu&layout=donut-vertical&theme=tokyonight" alt="Top Langs">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=allancorr3a&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allancorr3a&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas">
 </p>
 
 ---
 
 ## 📚 Atualmente estudando
 
-- TypeScript  
-- Roblox Lua Game Development  
-- Testes Automatizados (Jest, Cypress)  
-- APIs com Node.js e segurança em back-end  
+- **TypeScript**
+- **Roblox Lua**: desenvolvimento de jogos
+- **Testes automatizados**: Jest e Cypress
+- **APIs com Node.js** e segurança em back-end
 
 ---
 
-## 🌎 Conecte-se comigo
+## 🤝 Vamos conversar?
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-AllanCorrea-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/allancorr3a/)
-📧 AllanCorr3a@gmail.com
-
----
+Estou aberto a oportunidades, estágios e projetos em que eu possa contribuir e aprender. Me chame pelo [LinkedIn](https://www.linkedin.com/in/allancorr3a/) ou por e-mail: **AllanCorr3a@gmail.com**.
 
 <p align="center">
-  <img src="https://www.imagensanimadas.com/data/media/562/linha-imagem-animada-0015.gif" width="100%">
   <br>
   <em>“Criar com propósito. Aprender com paixão. Compartilhar com humildade.”</em>
 </p>
